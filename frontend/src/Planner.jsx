@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { MODES } from './routing.js'
 import PlaceInput from './PlaceInput.jsx'
 
-const API = 'http://localhost:8080/api/trips'
+const API = (import.meta.env.VITE_API_URL || 'http://localhost:8080') + '/api/trips'
 const FLAG = { car: 'd', bike: 'd', truck: 'd', bus: 'r', train: 'r', cycle: 'b', walk: 'w' }
 const MODE_NOTE = {
   bike: 'Map-la car route theriyum. Bike (two-wheeler) route-ku keela "Google Maps-la open pannu" click pannu.',
