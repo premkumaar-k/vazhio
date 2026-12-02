@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { MODES } from './routing.js'
+import { MODES } from './Routing.js'
 import PlaceInput from './PlaceInput.jsx'
 
 const API = (import.meta.env.VITE_API_URL || 'http://localhost:8080') + '/api/trips'
