@@ -1,5 +1,5 @@
 # Vazhio – India Trip Planner
-
+🌐 **Live:** https://vazhio.vercel.app
 Plan trips across India: routes on Google Maps, trip budget calculator, weather, nearby places, and saved trips with login.
 
 ## Features
